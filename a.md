@@ -1,0 +1,24 @@
+youngjoong.kim@vatech.co.kr	
+kyeonghwan.wi@vatech.co.kr	
+sanghoon.lee@vatech.co.kr	
+siyoung.lee@vatech.co.kr	
+hyuckjong.kwon@vatech.co.kr	
+sangwoo.park@vatech.co.kr	
+hyeyeong.an@vatech.co.kr	
+jinbok.lee@vatech.co.kr	
+	sangsoo.lee@vatech.co.kr
+woochul.jung@rayence.com	
+dooyoung.kim@rayence.com	
+sehyun.park@rayence.com	
+	donghee.seo@rayence.com
+	hoyoung.hong@rayence.com
+	chihoon.yoon@rayence.com
+	jeongyun.ha@rayence.com
+jooeun.jeong@rayence.com	
+yongho.cho@vatechkorea.com	
+doun.kim@vatechkorea.com	
+hyerim.song@vatechkorea.com	
+ilchan.yang@vatechkorea.com	
+larry.yang@vatechkorea.com	
+jiyeon.yang@vatechkorea.com	
+gunfeel.ra@vatechkorea.com	
