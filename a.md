@@ -1,21 +1,43 @@
-hakseung.lee@rayence.com	
-jeff.kim@rayence.com	
-injong.kim@rayence.com	
-	hoonji.choi@rayence.com
-	doohong.kim@rayence.com
-	seowon.jang@rayence.com
-	heebin.kim@rayence.com
-	heungshin.gwak@rayence.com
-	gowoo.park@rayence.com
-	mina.jung@rayence.com
-youngkwon.seo@rayence.com	
-kyungeun.park@rayence.com	
-youngjin.son@rayence.com	
-namyoung.ha@rayence.com	
-kevin.kim@rayence.com	
-seokju.kang@rayence.com	
-seohyun.kim@rayence.com	
-boram.lee@rayence.com	
-mira.byeon@rayence.com	
-imil.mook@rayence.com	
-seokyoung.heo@rayence.com	
+sangrae.kim@vatecheng.com
+hyunseok.kim@vatecheng.com
+jaeyoung.na@vatecheng.com
+sunggil.choi@vatecheng.com
+sungjun.kim@vatecheng.com
+heejung.lee@vatecheng.com
+sungmin.kim@vatecheng.com
+ryukang.kim@vatecheng.com
+daegeun.ko@vatecheng.com
+jiseong.mun@vatecheng.com
+kwanmin.ko@vatecheng.com
+daehyun.shin@vatecheng.com
+yuil.lee@vatecheng.com
+sanghoon.kim@vatecheng.com
+sunju.lee@vatecheng.com
+ilhyung.kim@vatecheng.com
+seungsuk.hong@vatecheng.com
+heonyoung.kim@vatecheng.com
+gilho.song@vatecheng.com
+suk.kim@vatecheng.com
+junggill.choi@vatecheng.com
+daegwang.shin@vatecheng.com
+hyunghoan.choi@vatecheng.com
+sunggyu.jeong@vatecheng.com
+sangjin.lee@vatecheng.com
+yunbo.sim@vatecheng.com
+hakwon.hong@vatecheng.com
+sinyoung.oh@vatecheng.com
+jaeyoung.an@vatecheng.com
+sangyong.choi@vatecheng.com
+jiyoung.kim@vatecheng.com
+eunyoung.yeo@vatecheng.com
+heechan.moon@vatecheng.com
+heena.yoon@vatecheng.com
+sangkyu.you@vatecheng.com
+sangjune.park@vatecheng.com
+gichol.kim@vatecheng.com
+sunghun.kim@vatecheng.com
+inhwan.bang@vatecheng.com
+ilmin.an@vatecheng.com
+minjun.lee@vatecheng.com
+jiho.na@vatecheng.com
+seungjin.lee@vatecheng.com
