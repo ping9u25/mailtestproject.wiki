@@ -1,24 +1,21 @@
-youngjoong.kim@vatech.co.kr	
-kyeonghwan.wi@vatech.co.kr	
-sanghoon.lee@vatech.co.kr	
-siyoung.lee@vatech.co.kr	
-hyuckjong.kwon@vatech.co.kr	
-sangwoo.park@vatech.co.kr	
-hyeyeong.an@vatech.co.kr	
-jinbok.lee@vatech.co.kr	
-	sangsoo.lee@vatech.co.kr
-woochul.jung@rayence.com	
-dooyoung.kim@rayence.com	
-sehyun.park@rayence.com	
-	donghee.seo@rayence.com
-	hoyoung.hong@rayence.com
-	chihoon.yoon@rayence.com
-	jeongyun.ha@rayence.com
-jooeun.jeong@rayence.com	
-yongho.cho@vatechkorea.com	
-doun.kim@vatechkorea.com	
-hyerim.song@vatechkorea.com	
-ilchan.yang@vatechkorea.com	
-larry.yang@vatechkorea.com	
-jiyeon.yang@vatechkorea.com	
-gunfeel.ra@vatechkorea.com	
+hakseung.lee@rayence.com	
+jeff.kim@rayence.com	
+injong.kim@rayence.com	
+	hoonji.choi@rayence.com
+	doohong.kim@rayence.com
+	seowon.jang@rayence.com
+	heebin.kim@rayence.com
+	heungshin.gwak@rayence.com
+	gowoo.park@rayence.com
+	mina.jung@rayence.com
+youngkwon.seo@rayence.com	
+kyungeun.park@rayence.com	
+youngjin.son@rayence.com	
+namyoung.ha@rayence.com	
+kevin.kim@rayence.com	
+seokju.kang@rayence.com	
+seohyun.kim@rayence.com	
+boram.lee@rayence.com	
+mira.byeon@rayence.com	
+imil.mook@rayence.com	
+seokyoung.heo@rayence.com	
