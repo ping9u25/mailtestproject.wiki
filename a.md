@@ -1,43 +1,123 @@
-sangrae.kim@vatecheng.com
-hyunseok.kim@vatecheng.com
-jaeyoung.na@vatecheng.com
-sunggil.choi@vatecheng.com
-sungjun.kim@vatecheng.com
-heejung.lee@vatecheng.com
-sungmin.kim@vatecheng.com
-ryukang.kim@vatecheng.com
-daegeun.ko@vatecheng.com
-jiseong.mun@vatecheng.com
-kwanmin.ko@vatecheng.com
-daehyun.shin@vatecheng.com
-yuil.lee@vatecheng.com
-sanghoon.kim@vatecheng.com
-sunju.lee@vatecheng.com
-ilhyung.kim@vatecheng.com
-seungsuk.hong@vatecheng.com
-heonyoung.kim@vatecheng.com
-gilho.song@vatecheng.com
-suk.kim@vatecheng.com
-junggill.choi@vatecheng.com
-daegwang.shin@vatecheng.com
-hyunghoan.choi@vatecheng.com
-sunggyu.jeong@vatecheng.com
-sangjin.lee@vatecheng.com
-yunbo.sim@vatecheng.com
-hakwon.hong@vatecheng.com
-sinyoung.oh@vatecheng.com
-jaeyoung.an@vatecheng.com
-sangyong.choi@vatecheng.com
-jiyoung.kim@vatecheng.com
-eunyoung.yeo@vatecheng.com
-heechan.moon@vatecheng.com
-heena.yoon@vatecheng.com
-sangkyu.you@vatecheng.com
-sangjune.park@vatecheng.com
-gichol.kim@vatecheng.com
-sunghun.kim@vatecheng.com
-inhwan.bang@vatecheng.com
-ilmin.an@vatecheng.com
-minjun.lee@vatecheng.com
-jiho.na@vatecheng.com
-seungjin.lee@vatecheng.com
+wooseong.yu@vatechewoo.com	
+minha.lee@vatechewoo.com	
+danha.kim@vatechewoo.com	
+hyerin.shin@vatechewoo.com	
+jiyeon.her@vatechewoo.com	
+dongsuk.park@vatechewoo.com	
+joohee.lee@vatechewoo.com	
+jeongseok.park@vatechewoo.com	
+geunho.kim@vatechewoo.com	
+cheewhan.kim@vatechewoo.com	
+yunju.cho@vatechewoo.com	
+	kwangwon.kim@vatechewoo.com
+	andy.kim@vatechewoo.com
+	seungseop.song@vatechewoo.com
+kounghwa.lee@vatechewoo.com	
+samuel.ahn@vatechewoo.com	
+taylor.lee@vatech.co.kr	
+yoonhyung.choi@vatech.co.kr	
+minjoo.shin@vatechglobal.com	
+alex.park@rayence.com	
+suyoung.choi@rayence.com	suyoung.choi@rayence.com
+nissi.kim@vatechewoo.com	
+song.lim@vatech.co.kr	
+minhan.kim@vatech.co.kr	
+shintae.kim@vatech.co.kr	
+	
+	sangkeun.lee@vatech.co.kr
+	junyoung.gi@vatech.co.kr
+	youngmin.oh@vatech.co.kr
+	eungki.kim@vatech.co.kr
+	jiseok.yang@vatech.co.kr
+	joohwan.kim@vatech.co.kr
+	junyoung.kong@vatech.co.kr
+	mijeong.jeon@vatech.co.kr
+	eunhoe.kim@vatech.co.kr
+	jaeho.cho@vatech.co.kr
+	sangho.choi@vatech.co.kr
+	subin.kim@vatech.co.kr
+	jisu.yoo@vatech.co.kr
+	junghoon.Kim@vatech.co.kr
+	soobin.bae@vatech.co.kr
+	kyungmin.park@vatech.co.kr
+	sanghwa.park@vatech.co.kr
+	sujin.seong@vatech.co.kr
+	seungmin.jo@vatech.co.kr
+	jihyang.kim@vatech.co.kr
+	jungsoo.noh@vatech.co.kr
+	insik.kang@vatech.co.kr
+	kitae.kim@vatech.co.kr
+	soonhyun.kwon@vatech.co.kr
+	kibum.kim@vatech.co.kr
+	minwoo.kim@vatech.co.kr
+	youngjoo.yang@vatech.co.kr
+	supil.jeon@vatech.co.kr
+	wonhyun.cho@vatech.co.kr
+	yoonyi.kim@vatech.co.kr
+sungmin.lee@vatech.co.kr	
+junsoung.kwark@vatech.co.kr	
+justin.yu@rayence.com	
+hyunki.lee@vatech.co.kr	
+youngil.choi@vatech.co.kr	
+seunghoon.hyun@vatech.co.kr	
+jeongsook.jo@vatech.co.kr	
+soohyeon.oh@vatech.co.kr	
+#N/A	
+chanhee.kim@vatech.co.kr	
+kerri.kim@vatech.co.kr	
+minho.han@vatech.co.kr	
+juyoung.kim@rayence.com	
+yongjun.park@vatech.co.kr	
+indeok.lee@vatech.co.kr	
+jay.yeon@vatech.co.kr	
+rakbin.choi@vatech.co.kr	
+	hyunkyu.park@vatech.co.kr
+	hyunbin.park@vatech.co.kr
+	hyunki.kim@vatech.co.kr
+	hohyun.kang@vatech.co.kr
+luna.moon@rayence.com	
+boreum.an@vatechglobal.com	
+naeun.min@vatechglobal.com	
+wb.kim@vatech.co.kr	
+jaeho.kim@vatech.co.kr	
+sunpil.kim@vatech.co.kr	
+changu.han@vatech.co.kr	
+yongshin.kim@vatech.co.kr	
+suduck.lee@vatech.co.kr	
+	daerim.han@vatech.co.kr
+	youngsun.oh@vatech.co.kr
+kwanghoon.kim@vatech.co.kr	kwanghoon.kim@vatech.co.kr
+kyoungsoo.kim@vatech.co.kr	
+seungsoo.kim@vatech.co.kr	
+dongseok.kim@vatech.co.kr	
+seok.lee@vatech.co.kr	
+	hj.jeon@vatech.co.kr
+	jinsik.seo@vatech.co.kr
+daniel.kim@vatech.co.kr	
+soyoung.kim@vatech.co.kr	
+sanghyup.lee@vatech.co.kr	
+	
+dongyub.lee@vatech.co.kr	
+hj.lee@vatech.co.kr	
+sumin.chung@vatech.co.kr	
+teo.jeong@woorien.com	
+ina.choi@woorien.com	
+hyoseong.do@woorien.com	
+ilgyu.jang@woorien.com	
+jinyong.park@woorien.com	
+juho.park@woorien.com	
+junhyeok.lee@woorien.com	
+sunlee.cho@woorien.com	
+hyunwoo.baek@woorien.com	
+	kyungmin.park@woorien.com
+	yeonja.lee@woorien.com
+	byoungchan.lim@woorien.com
+sang.lee@woorien.com	
+juwon.lee@woorien.com	
+chloe.ji@woorien.com	
+leo.park@myvetimaging.com	
+seungyun.park@woorien.com	
+seokbin.ko@woorien.com	
+sangyun.kim@woorien.com	
+youngsik.lee@vatech.co.kr	
+	sangmin.an@woorien.com
